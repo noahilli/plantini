@@ -18,7 +18,7 @@
     "@strapi/plugin-cloud": "4.25.10",
     "@strapi/plugin-i18n": "4.25.10",
     "@strapi/plugin-users-permissions": "4.25.10",
-    "@strapi/strapi": "4.25.10",
+    "@strapi/strapi": "5.66.0",
     "better-sqlite3": "8.6.0",
     "bullmq": "5.58.5",
     "ioredis": "5.11.1",
